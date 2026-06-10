@@ -73,7 +73,3 @@ notebook-lm-clone/
 └── assets/                     # diagrams + UI screenshots
 ```
 
-## 📚 Background
-Originally forked from
-[patchy631/ai-engineering-hub/notebook-lm-clone](https://github.com/patchy631/ai-engineering-hub).
-See the original tutorial for the full walkthrough.
